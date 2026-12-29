@@ -5,7 +5,7 @@ module.exports = {
     branch: true
   },
   hooks: {
-    prerelease: "pnpm run build",
-    prepublish: "pnpm run build",
+    prerelease: "npm run build",
+    prepublish: "npm run build",
   },
 };
