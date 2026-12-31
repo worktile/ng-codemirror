@@ -1,6 +1,11 @@
 {
   "name": "ng-codemirror",
   "version": "22.0.0",
+  "engines": {
+    "pnpm": ">=11.0.0",
+    "npm": "Please use pnpm instead of npm to install dependencies",
+    "yarn": "Please use pnpm instead of yarn to install dependencies"
+  },
   "dependencies": {
     "tslib": "^2.3.0",
     "codemirror": "^6.0.1",

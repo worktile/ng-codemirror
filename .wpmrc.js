@@ -1,6 +1,6 @@
 module.exports = {
   allowBranch: ["master", "12.*", "13.*"],
-  bumpFiles: ["package.json", "package-lock.json", "src/package.json"],
+  bumpFiles: ["package.json", "src/package.json"],
   skip: {
     branch: true
   },
